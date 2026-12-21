@@ -1,0 +1,9 @@
+{
+  "dataset_name": "theoremqa",
+  "eval_result_map": {
+    "naive": "./exam/output/eval/theoremqa/naive_eval.json",
+    "full_text": "./exam/output/eval/theoremqa/full_text_eval.json",
+    "compress_k256": "./exam/output/eval/theoremqa/compress_k256_eval.json",
+    "compress_k512": "./exam/output/eval/theoremqa/compress_k512_eval.json"
+  }
+}
