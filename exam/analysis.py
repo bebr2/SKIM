@@ -353,15 +353,13 @@ def compute_mode_baselines(
 					missing_skills += 1
 			token_vals.append(_mode_token_cost(mode, skill_ids, full_token_map))
 
-			# For compress mode: check if any skill's full_text token < k
-			# If so, use full_text's correct value for accuracy calculation
-			use_full_text_correct = False
-			if k is not None and skill_ids:
-				for sid in skill_ids:
-					full_tokens = full_token_map.get(sid, 0)
-					if full_tokens < k:
-						use_full_text_correct = True
-						break
+			# For compress mode: only substitute full_text correctness when ALL skills in the
+			# instance are shorter than k (so effective token cost equals full_text exactly).
+			use_full_text_correct = (
+				k is not None
+				and bool(skill_ids)
+				and all(full_token_map.get(sid, 0) < k for sid in skill_ids)
+			)
 
 			if use_full_text_correct:
 				skip_count += 1
