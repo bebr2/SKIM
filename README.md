@@ -49,6 +49,7 @@
 
 ## 📢 News
 
+- **[2026.12]** 🔄 **arXiv v3 & Code Sync**: Synced the repository with the latest arXiv v3 manuscript, including updated soft-compression baseline evaluations, a multi-skill fallback fix in `exam/analysis.py`, and minor table/CLI corrections. These revisions do not affect any main conclusions, nor the effectiveness or statistical significance of SKIM.
 - **[2026.12]** 🎉 **SKIM has been accepted to ICLR 2027!** We have released the full training/evaluation codebase, the Stage 3 alignment dataset ([`bebr2/SKIM-Data`](https://huggingface.co/datasets/bebr2/SKIM-Data)), and the Stage 1 Qwen3-8B checkpoint ([`bebr2/SKIM-Qwen3-8B-Stage1`](https://huggingface.co/bebr2/SKIM-Qwen3-8B-Stage1)).
 
 > ⭐ If you find **SKIM** useful for your research or agent deployments, please consider starring this repository!

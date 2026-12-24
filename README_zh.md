@@ -49,6 +49,7 @@
 
 ## 📢 最新动态
 
+- **[2026.12]** 🔄 **arXiv v3 与代码同步**：仓库已与最新 arXiv v3 同步，包含软压缩基线评测更新、`exam/analysis.py` 多技能回退条件修复及少量表格与命令行勘误。上述修订不影响论文的任何主要结论以及 SKIM 方法的有效性与统计显著性。
 - **[2026.12]** 🎉 **好消息：本文已被 ICLR 2027 录用！** 现已正式开源完整训练与评测代码、Stage 3 任务对齐数据集（[`bebr2/SKIM-Data`](https://huggingface.co/datasets/bebr2/SKIM-Data)）以及 Stage 1 Qwen3-8B 预训练权重（[`bebr2/SKIM-Qwen3-8B-Stage1`](https://huggingface.co/bebr2/SKIM-Qwen3-8B-Stage1)）。
 
 > ⭐ 如果 **SKIM** 对你的科研或 Agent 工程部署有帮助，欢迎点一颗 Star 支持一下！
