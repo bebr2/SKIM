@@ -2,7 +2,7 @@
 set -euo pipefail
 
 export SKIM_STAGE="${SKIM_STAGE:-stage3_alignment}"
-export ENV_FILE="${ENV_FILE:-configs/stage3_alignment.env.example}"
+export ENV_FILE="${1:-${ENV_FILE:-configs/stage3_alignment.env.example}}"
 
 if ! python -c "import deepspeed" >/dev/null 2>&1; then
   export USE_DEEPSPEED=false

@@ -206,12 +206,13 @@ python prepare/generate_answer.py \
   --analysis-file ./prepare/output/skill_analysis.jsonl \
   --origin-file ./prepare/output/stage1_train.jsonl \
   --split-file ./prepare/output/skill_splits.jsonl \
-  --direct-output-file ./prepare/output/stage3_direct_raw.jsonl \
-  --react-output-file ./prepare/output/stage3_react_raw.jsonl
+  --direct-output ./prepare/output/stage3_direct_raw.jsonl \
+  --react-output ./prepare/output/stage3_react_raw.jsonl
 
 python prepare/clean_answer_output.py \
   --input ./prepare/output/stage3_direct_raw.jsonl \
-  --output ./data/stage3_direct.jsonl
+  --output ./data/stage3_direct.jsonl \
+  --tokenizer Qwen/Qwen3-8B
 ```
 
 </details>

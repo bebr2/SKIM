@@ -2,7 +2,7 @@
 set -euo pipefail
 
 export SKIM_STAGE="${SKIM_STAGE:-stage1_reconstruction}"
-export ENV_FILE="${ENV_FILE:-configs/stage1_reconstruction.env.example}"
+export ENV_FILE="${1:-${ENV_FILE:-configs/stage1_reconstruction.env.example}}"
 
 if ! python -c "import deepspeed" >/dev/null 2>&1; then
   export USE_DEEPSPEED=false
